@@ -1,0 +1,67 @@
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3873621704'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3491226444'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3491226444'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3491226444'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>)
+    at stringify (<anonymous>) {
+  digest: '3491226444'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3873621704'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3873621704'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3873621704'
+}
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  digest: '224288865'
+}
+ ⨯ Error: Could not find the module "C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\next-devtools\userspace\app\segment-explorer-node.js#SegmentViewNode" in the React Client Manifest. This is probably a bug in the React Server Components bundler.
+    at stringify (<anonymous>) {
+  digest: '3873621704'
+}
+[TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function]
+ ⨯ [TypeError: __webpack_modules__[moduleId] is not a function] {
+  page: '/'
+}
+ ⨯ Error: Cannot find module './124.js'
+Require stack:
+- C:\Users\Jorge\Downloads\BIO LAB SITE\.next\server\webpack-runtime.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\.next\server\app\page.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\server\require.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\server\load-components.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\build\utils.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\build\swc\options.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\build\swc\index.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\server\config.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\server\next.js
+- C:\Users\Jorge\Downloads\BIO LAB SITE\node_modules\next\dist\server\lib\start-server.js
+    at <unknown> (C:\Users\Jorge\Downloads\BIO LAB SITE\.next\server\app\admin\page.js:2:7732)
+    at Object.<anonymous> (C:\Users\Jorge\Downloads\BIO LAB SITE\.next\server\app\admin\page.js:2:7790) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/admin'
+}

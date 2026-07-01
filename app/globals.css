@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Inter", "Segoe UI", Arial, sans-serif;
+  --brand-red: #ff1f2f;
+  --brand-wine: #8f0f1b;
+  --brand-black: #050505;
+  --brand-graphite: #161111;
+  --brand-white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fafafa;
+  color: var(--brand-graphite);
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+}
+
+::selection {
+  background: var(--brand-red);
+  color: var(--brand-white);
+}
+
+.brand-shell {
+  background:
+    radial-gradient(circle at 12% 8%, rgba(255, 31, 47, 0.08), transparent 30%),
+    radial-gradient(circle at 86% 18%, rgba(255, 31, 47, 0.06), transparent 26%),
+    linear-gradient(180deg, #ffffff 0%, #fafafa 46%, #f6f7f9 100%);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.74);
+  border: 1px solid rgba(22, 17, 17, 0.08);
+  backdrop-filter: blur(22px);
+  box-shadow: 0 18px 55px rgba(22, 17, 17, 0.08);
+}
+
+.red-glow {
+  box-shadow: 0 22px 80px rgba(255, 31, 47, 0.13);
+}
+
+.light-site .text-white {
+  color: var(--brand-graphite);
+}
+
+.light-site .text-white\/82,
+.light-site .text-white\/78,
+.light-site .text-white\/76,
+.light-site .text-white\/74,
+.light-site .text-white\/72,
+.light-site .text-white\/70,
+.light-site .text-white\/68,
+.light-site .text-white\/66,
+.light-site .text-white\/65,
+.light-site .text-white\/64,
+.light-site .text-white\/62,
+.light-site .text-white\/56,
+.light-site .text-white\/50,
+.light-site .text-white\/45,
+.light-site .text-white\/42 {
+  color: rgba(22, 17, 17, 0.68);
+}
+
+.light-site .bg-white\/8,
+.light-site .bg-white\/\[0\.06\],
+.light-site .bg-white\/\[0\.055\],
+.light-site .bg-white\/\[0\.04\] {
+  background-color: rgba(255, 255, 255, 0.84);
+}
+
+.light-site .border-white\/10,
+.light-site .border-white\/12,
+.light-site .border-white\/14 {
+  border-color: rgba(22, 17, 17, 0.08);
+}
+
+.light-site .bg-biolab-black\/60,
+.light-site .bg-biolab-black\/75,
+.light-site .bg-biolab-black\/82 {
+  background-color: rgba(255, 255, 255, 0.88);
+}
+
+.light-site .red-band,
+.light-site .red-band .text-white,
+.light-site .red-band .text-white\/78,
+.light-site .red-band .text-white\/70 {
+  color: #ffffff;
+}
+
+.light-site .bg-biolab-red.text-white,
+.light-site .hover\:bg-biolab-red:hover,
+.light-site .hover\:bg-biolab-red:hover * {
+  color: #ffffff;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
